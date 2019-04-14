@@ -46,6 +46,8 @@ https://www.zeczec.com/
 
 ## What we won't do
 
+We don't need an expensive office. We work on laptops or in cybercafes for 60twd per hour.
+
 
 
 
