@@ -44,8 +44,7 @@ Solid documentation and guides about how to use Mykra
 
 
 
-We won’t
-
+## What we won't do
 
 
 
